@@ -375,25 +375,8 @@ Code0 Extension: https://marketplace.visualstudio.com/items?itemName=frigga.code
 
 📸 Screenshots
 
-Add actual screenshots of your application here.
+<img width="1861" height="931" alt="image" src="https://github.com/user-attachments/assets/8f57d3f6-8e5a-4636-96be-3ca384b170c3" />
 
-Suggested screenshots:
-
-Homepage and navigation.
-Student registration and login.
-PG and hostel listing page.
-Property details page.
-Google Maps integration.
-Student, landlord or admin dashboard.
-
-Example:
-
-markdown
-![StayNest Homepage](screenshots/home.png)
-
-![Property Listings](screenshots/listings.png)
-
-![Property Details](screenshots/property-details.png)
 
 🔮 Future Enhancements
 
